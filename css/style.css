@@ -1,0 +1,68 @@
+/* Variables (desafío extra) */
+:root {
+  --color-principal: #007bff;
+  --color-fondo: #f5f5f5;
+  --color-texto: #333;
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo general */
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  padding: 20px;
+}
+
+/* Contenedor */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Título principal */
+h1 {
+  color: #111;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Párrafos */
+p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Imagen */
+.producto img {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+/* Botón */
+.boton {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  background-color: var(--color-principal);
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+/* Hover (extra) */
+.boton:hover {
+  background-color: #0056b3;
+}
